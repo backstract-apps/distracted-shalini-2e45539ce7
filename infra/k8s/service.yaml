@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: distracted-shalini-2e45539ce7-srv
+spec:
+  selector:
+    app: distracted-shalini-2e45539ce7
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
